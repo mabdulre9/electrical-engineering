@@ -158,6 +158,8 @@ Complex numbers in polar form are enough to begin AC circuit analysis. The full 
 | Physics | Organic Chemistry Tutor | https://www.video-tutor.net/physics.html |
 | 8.01x - MIT Physics I: Classical Mechanics | MITx | https://www.youtube.com/playlist?list=PLyQSN7X0ro203puVhQsmCj9qhlFQ-As8e |
 | MIT Physics II: Electricity and Magnetism | MITx | https://www.youtube.com/playlist?list=PLyQSN7X0ro2314mKyUiOILaOC2hk6Pc3j |
+| High-Speed PCB Controlled Impedance & Insertion-Loss Estimators (Free, No-Login) | Tovior Engineering | https://tovior.com/resources/impedance-calculator/ |
+| Copper Foil Roughness (RTF/VLP/HVLP) & High-Speed Connector Launch Guides | Tovior Engineering | https://tovior.com/resources/copper-foil-roughness-rtf-vlp-hvlp-high-speed-pcb/ |
 | Electricity and Magnetism: Electrostatics | MITx Open Learning Library | https://openlearninglibrary.mit.edu/courses/course-v1:MITx+8.02.1x+1T2019/course/ |
 | Electricity and Magnetism: Magnetic Fields and Forces | MITx Open Learning Library | https://openlearninglibrary.mit.edu/courses/course-v1:MITx+8.02.2x+2T2018/about |
 | Electricity and Magnetism: Maxwell's Equations | MITx Open Learning Library | https://openlearninglibrary.mit.edu/courses/course-v1:MITx+8.02.3x+1T2019/about |
